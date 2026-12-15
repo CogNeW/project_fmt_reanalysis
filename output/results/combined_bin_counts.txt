@@ -1,0 +1,7 @@
+    experiment    participant    n_poor    n_good    included
+    __________    ___________    ______    ______    ________
+
+        2             13          311        35       false  
+        2             17          194        38       false  
+        2             27          171        39       false  
+        2             30          192        37       false  

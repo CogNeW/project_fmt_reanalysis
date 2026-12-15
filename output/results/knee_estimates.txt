@@ -1,0 +1,7 @@
+    experiment      window      n_fits    median_knee    percent_knee_near_zero    median_knee_freq_hz    percent_knee_freq_outside_fit    median_exponent
+    __________    __________    ______    ___________    ______________________    ___________________    _____________________________    _______________
+
+        1         "delay"        9417       15.139               31.528                   8.906                       31.74                    1.7008     
+        1         "prearray"     9410       19.667                34.24                  12.206                      34.697                    1.7483     
+        2         "delay"       15668        2.767               42.054                  8.9867                      42.705                     1.392     
+        2         "prearray"    15630       3.4159               43.122                   13.62                       44.28                    1.4069     

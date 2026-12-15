@@ -1,0 +1,9 @@
+    experiment     estimator      median_r_squared_delay    median_r_squared_cue
+    __________    ____________    ______________________    ____________________
+
+        1         "hann"                 0.73917                  0.75014       
+        1         "multitaper"           0.91642                   0.9229       
+        1         "slepian1"             0.74781                  0.75805       
+        2         "hann"                 0.70094                  0.70469       
+        2         "multitaper"           0.89713                  0.90557       
+        2         "slepian1"             0.70904                  0.71445       

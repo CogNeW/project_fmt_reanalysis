@@ -1,0 +1,5 @@
+    experiment      weighting       median_r_squared
+    __________    ______________    ________________
+
+        2         "flat"                0.96929     
+        2         "hann_squared"        0.95481     

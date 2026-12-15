@@ -1,0 +1,24 @@
+    experiment      window         measure       direction     freq_low    freq_high     mass          p         n_permutations
+    __________    __________    _____________    __________    ________    _________    _______    __________    ______________
+
+        1         "delay"       "corrected"      "positive"     6.2305      7.6604       6.5203       0.18696         5000     
+        1         "delay"       "corrected"      "positive"     17.505      21.522       7.0928       0.15917         5000     
+        1         "delay"       "corrected"      "negative"          2      3.0233      -11.569      0.055589         5000     
+        1         "delay"       "corrected"      "negative"     32.534      36.074      -6.8704       0.16997         5000     
+        1         "delay"       "uncorrected"    "negative"          2           2      -2.1625       0.38892         5000     
+        1         "delay"       "uncorrected"    "negative"      2.459      3.0233      -6.4443       0.23915         5000     
+        1         "delay"       "uncorrected"    "negative"     29.341          40      -10.334       0.10758         5000     
+        1         "prearray"    "corrected"      "positive"     5.0675       12.84       24.494    0.00039992         5000     
+        1         "prearray"    "corrected"      "negative"     2.2177      2.7266      -8.0244      0.094181         5000     
+        1         "prearray"    "corrected"      "negative"     32.534      32.534      -2.5179       0.35013         5000     
+        1         "prearray"    "uncorrected"    "positive"     5.0675       11.58       21.634      0.009798         5000     
+        2         "delay"       "corrected"      "positive"     5.0675      7.6604       14.253      0.013397         5000     
+        2         "delay"       "corrected"      "positive"     15.787      17.505       4.7297       0.20936         5000     
+        2         "delay"       "corrected"      "negative"     2.2177      3.3523      -14.258      0.013397         5000     
+        2         "delay"       "corrected"      "negative"     29.341      32.534      -5.6325       0.16937         5000     
+        2         "delay"       "uncorrected"    "positive"     5.0675      7.6604       12.961      0.040392         5000     
+        2         "prearray"    "corrected"      "positive"     6.2305       19.41       34.011    0.00019996         5000     
+        2         "prearray"    "corrected"      "negative"          2      3.7171       -21.02     0.0033993         5000     
+        2         "prearray"    "corrected"      "negative"     29.341          40      -12.115      0.034593         5000     
+        2         "prearray"    "uncorrected"    "positive"      5.619      17.505        38.34    0.00019996         5000     
+        2         "prearray"    "uncorrected"    "negative"          2      2.2177      -4.3548       0.27135         5000     

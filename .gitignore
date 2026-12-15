@@ -1,0 +1,16 @@
+# Pipeline outputs: share only the results tables and figures
+output/*
+!output/results/
+!output/figures/
+output_previous/
+run_all_console.txt
+run_all_log.txt
+
+# Local checks and drafting helpers (depend on files outside this repository)
+checks/
+make_numbers_sheet.py
+make_results_page.py
+TODO.md
+
+# MATLAB autosave
+*.asv

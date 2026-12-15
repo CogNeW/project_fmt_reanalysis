@@ -1,0 +1,15 @@
+               quantity               experiment      window          predictor        covariates       mean          se          ci_low      ci_high        t        df        p            dz        n 
+    ______________________________    __________    __________    _________________    __________    __________    _________    __________    ________    ________    __    __________    _________    __
+
+    "slope after exclusion"               1         "delay"       "theta_specparam"        ""          0.022339     0.015251    -0.0089014    0.053579      1.4647    28       0.15413        0.272    29
+    "accuracy z of removed trials"        1         "delay"       ""                       ""        -0.0079212     0.050275       -0.1109    0.095062    -0.15756    28       0.87594    -0.029258    29
+    "theta z of removed trials"           1         "delay"       ""                       ""          -0.42593     0.060969      -0.55082    -0.30104     -6.9859    28    1.3487e-07      -1.2972    29
+    "slope after exclusion"               1         "prearray"    "theta_specparam"        ""          0.020849    0.0090723     0.0022657    0.039433      2.2981    28      0.029231      0.42676    29
+    "accuracy z of removed trials"        1         "prearray"    ""                       ""         -0.047835     0.048076      -0.14631    0.050644      -0.995    28       0.32826     -0.18477    29
+    "theta z of removed trials"           1         "prearray"    ""                       ""          -0.63062     0.050532      -0.73413    -0.52711      -12.48    28    5.8771e-13      -2.3174    29
+    "slope after exclusion"               2         "delay"       "theta_specparam"        ""          0.025404     0.011528     0.0020454    0.048763      2.2036    37      0.033854      0.35747    38
+    "accuracy z of removed trials"        2         "delay"       ""                       ""         -0.042256      0.03183      -0.10675    0.022238     -1.3276    37       0.19246     -0.21536    38
+    "theta z of removed trials"           2         "delay"       ""                       ""          -0.62839     0.049014      -0.72771    -0.52908     -12.821    37     3.502e-15      -2.0798    38
+    "slope after exclusion"               2         "prearray"    "theta_specparam"        ""          0.009997     0.010509     -0.011297    0.031291     0.95124    37       0.34765      0.15431    38
+    "accuracy z of removed trials"        2         "prearray"    ""                       ""           0.02678     0.030516     -0.035052    0.088611     0.87756    37       0.38585      0.14236    38
+    "theta z of removed trials"           2         "prearray"    ""                       ""          -0.65092     0.039782      -0.73153    -0.57032     -16.362    37    1.5884e-18      -2.6543    38
